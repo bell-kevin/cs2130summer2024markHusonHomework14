@@ -3,7 +3,7 @@
  * Program - Counting: Permutations and Combinations
  * CS 2130
  * Dr. Mark Huson
- * File: cs2130kevinBellHomework14.c
+ * File: cs2130kevinBellHomework14.d
  * This program investigate the usage of permutations 
  * and combinations and to recognize the limitations 
  * imposed by finite storage and representation of integer values.
