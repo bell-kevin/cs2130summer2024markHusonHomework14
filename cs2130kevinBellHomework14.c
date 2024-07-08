@@ -31,7 +31,7 @@ long long Combinations(int N, int X) {
 
 int main() {
     // Test the functions
-    printf("Check for correctness of functions:\n");
+    printf("\nCheck for correctness of functions:\n");
     printf("permutations: P(35,12) = %lld\n", Permutations(35, 12));
     printf("combinations: C(23,11) = %lld\n", Combinations(23, 11));
 
